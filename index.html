@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Color Blindness Simulator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>Color Blindness Simulator</h1>
+    <p>Upload an image and compare the original with a simulated version.</p>
+
+    <label class="upload-btn">
+      <input type="file" id="imageInput" accept="image/*" />
+      Upload Image
+    </label>
+
+    <div class="mode-buttons">
+      <button class="mode-btn active" data-mode="original">Original</button>
+      <button class="mode-btn" data-mode="protanopia">Protanopia</button>
+      <button class="mode-btn" data-mode="deuteranopia">Deuteranopia</button>
+      <button class="mode-btn" data-mode="tritanopia">Tritanopia</button>
+      <button class="mode-btn" data-mode="achromatopsia">Achromatopsia</button>
+    </div>
+
+    <div class="preview-grid">
+      <div class="preview-card">
+        <h2>Original</h2>
+        <canvas id="originalCanvas"></canvas>
+      </div>
+
+      <div class="preview-card">
+        <h2 id="simTitle">Simulated: Original</h2>
+        <canvas id="simCanvas"></canvas>
+      </div>
+    </div>
+
+    <p id="status">No image selected yet.</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
